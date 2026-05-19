@@ -1,0 +1,119 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+
+    {
+      "label": "Chat: Start Server",
+      "type": "shell",
+      "command": "java",
+      "args": ["-cp", "bin", "ChatServer"],
+      "presentation": {
+        "reveal": "always",
+        "panel": "new",
+        "focus": true
+      },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+
+    
+    {
+      "label": "Chat: Start Client",
+      "type": "shell",
+      "command": "java",
+      "args": [
+        "--module-path",
+        "C:\\javafx-sdk-25.0.1\\lib",
+        "--add-modules",
+        "javafx.controls",
+        "-cp",
+        "bin",
+        "ChatApplication"
+      ],
+      "presentation": {
+        "reveal": "always",
+        "panel": "new",
+        "focus": true
+      },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+
+    
+    {
+      "label": "Chat: Start Client 2",
+      "type": "shell",
+      "command": "java",
+      "args": [
+        "--module-path",
+        "C:\\javafx-sdk-25.0.1\\lib",
+        "--add-modules",
+        "javafx.controls",
+        "-cp",
+        "bin",
+        "ChatApplication"
+      ],
+      "presentation": {
+        "reveal": "always",
+        "panel": "new",
+        "focus": true
+      },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+
+  
+    {
+      "label": "Chat: Start Client 3",
+      "type": "shell",
+      "command": "java",
+      "args": [
+        "--module-path",
+        "C:\\javafx-sdk-25.0.1\\lib",
+        "--add-modules",
+        "javafx.controls",
+        "-cp",
+        "bin",
+        "ChatApplication"
+      ],
+      "presentation": {
+        "reveal": "always",
+        "panel": "new",
+        "focus": true
+      },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+
+    
+    {
+      "label": "Chat: Start Client 4",
+      "type": "shell",
+      "command": "java",
+      "args": [
+        "--module-path",
+        "C:\\javafx-sdk-25.0.1\\lib",
+        "--add-modules",
+        "javafx.controls",
+        "-cp",
+        "bin",
+        "ChatApplication"
+      ],
+      "presentation": {
+        "reveal": "always",
+        "panel": "new",
+        "focus": true
+      },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+
+    
+    {
+      "label": "Chat: Start All",
+      "dependsOn": ["Chat: Start Server", "Chat: Start Client"],
+      "dependsOrder": "parallel",
+      "problemMatcher": []
+    }
+  ]
+}
